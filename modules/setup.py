@@ -165,7 +165,7 @@ def genome_setup(genome, params, task_id):
                 )
 
             if not is_gz:
-                params["exp"] = file_path
+                params["exp"] = params["exp"] + ".gz"
 
 ###############################################################################
 ### BGZip and tabix files if necessary
